@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="7am - Media student, engineer, web developer, and photographer.">
+    <title>7am</title>
+    <!-- Favicon icon for the browser tab -->
+    <link rel="icon" type="image/png" href="77amlogo.png?v=2">
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Inter font for a modern, clean look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <!-- Logo on the left -->
+            <a href="#home" class="logo">
+                <img src="77amlogo.png" alt="7AM Logo" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <!-- Navigation links on the right -->
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-content">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hello, I'm <br><span class="highlight">7am</span></h1>
+                    <p>A full-stack web developer, photographer, and graphic designer, passionate about creating
+                        engaging and visually striking digital experiences that combine creativity and technology.</p>
+                    <div class="hero-actions">
+                        <a href="#work" class="btn">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                    </div>
+
+
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <!-- High quality aesthetic placeholder image from unsplash -->
+                        <img src="7amport.png" alt="7am portrait">
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dummy Sections for Scroll Demonstration -->
+        <section id="skills" class="section-content">
+            <div class="container">
+                <h2>My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">💻</div>
+                        <h3>Web Developer</h3>
+                        <p>Building responsive, modern, and interactive digital experiences.</p>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">📸</div>
+                        <h3>Photographer</h3>
+                        <p>Capturing stunning, high-quality visuals with an artistic eye.</p>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">🎨</div>
+                        <h3>Graphic Designer</h3>
+                        <p>Crafting beautiful, user-centric designs and striking brand graphics.</p>
+                    </div>
+                </div>
+
+                <div class="tech-stack fade-in">
+                    <div class="tech-tags">
+                        <span class="tech-tag">C</span>
+                        <span class="tech-tag">C++</span>
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="section-content">
+            <div class="container">
+                <h2>Featured Work</h2>
+
+                <div class="work-grid">
+                    <!-- Web Development Portfolio Piece -->
+                    <div class="work-card web-dev-card fade-in">
+                        <div class="work-info" style="padding-bottom: 0;">
+                            <h3>Web Development</h3>
+                            <p>This portfolio you are browsing is a custom-coded example of my web development
+                                capabilities built entirely from scratch. Beyond this site, I have extensive experience
+                                designing and developing numerous professional web applications, specializing in
+                                premium, high-performance layouts for hotels, restaurants, and commercial digital
+                                agencies.</p>
+                            <a href="#home" class="work-link">You're looking at it! <span>&uarr;</span></a>
+                        </div>
+
+                        <div class="code-collage-fullscreen">
+                            <!-- Central Website Image -->
+                            <div class="center-website-shot">
+                                <div class="browser-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <img src="photography/websites.png" alt="Portfolio Screenshot Sandbox" />
+                            </div>
+
+                            <!-- Floating code snippets -->
+                            <div class="floating-code code-html">
+                                <span>&lt;html&gt;</span><br>&nbsp;&nbsp;&lt;body&gt;...
+                            </div>
+                            <div class="floating-code code-css"><span>.portfolio {</span><br>&nbsp;&nbsp;display: grid;
+                            </div>
+                            <div class="floating-code code-js"><span>const</span> init = () =&gt;
+                                {<br>&nbsp;&nbsp;render();</div>
+                            <div class="floating-code code-media"><span>@media</span> (max) {<br>&nbsp;&nbsp;stack();
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photography Gallery -->
+                    <div class="work-card photography-card fade-in">
+                        <div class="work-info">
+                            <h3>Photography</h3>
+                            <p>An exclusive collection of my recent high-resolution photographic work and visual
+                                grading.</p>
+                        </div>
+
+                        <div class="gallery-preview">
+                            <img src="photography/photo_1_2026-03-26_06-45-28.jpg" alt="Photography 1"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_2_2026-03-26_06-45-28.jpg" alt="Photography 2"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_3_2026-03-26_06-45-28.jpg" alt="Photography 3"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_4_2026-03-26_06-45-28.jpg" alt="Photography 4"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_5_2026-03-26_06-45-28.jpg" alt="Photography 5"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_6_2026-03-26_06-45-28.jpg" alt="Photography 6"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_7_2026-03-26_06-45-28.jpg" alt="Photography 7"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_8_2026-03-26_06-45-28.jpg" alt="Photography 8"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_9_2026-03-26_06-45-28.jpg" alt="Photography 9"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_10_2026-03-26_06-45-28.jpg" alt="Photography 10"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_11_2026-03-26_06-45-28.jpg" alt="Photography 11"
+                                class="gallery-img" loading="lazy">
+                            <img src="photography/photo_12_2026-03-26_06-45-28.jpg" alt="Photography 12"
+                                class="gallery-img" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-action fade-in">
+                    <p>Want to check out my code or academic history?</p>
+                    <a href="https://github.com" target="_blank" class="btn btn-outline">View My GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-content">
+            <div class="container" style="text-align: center;">
+                <h2 style="margin-left: auto; margin-right: auto; display: inline-block;">Contact Me</h2>
+                <div class="contact-content fade-in"
+                    style="background: var(--bg-secondary); padding: 3rem; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.03);">
+                    <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2rem;">Let's build something
+                        amazing together. Reach out to me on my social platforms or directly on Fiverr!</p>
+                    <div class="social-links" style="justify-content: center; margin-top: 0;">
+                        <a href="https://www.fiverr.com/s/e62xwDj" target="_blank" aria-label="Fiverr"
+                            class="social-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle><text x="12" y="16" text-anchor="middle"
+                                    font-size="11" font-weight="900" font-family="sans-serif" stroke="none"
+                                    fill="currentColor">fi</text>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abderrazzak-harrat-86145632b" target="_blank"
+                            aria-label="LinkedIn" class="social-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/abdou_7am" target="_blank" aria-label="Instagram"
+                            class="social-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
